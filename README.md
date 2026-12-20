@@ -1,6 +1,6 @@
 # k-datafile-hdf5
 
-K1923 · 分层科学数据 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1923 · 分层科学数据 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 HDF5 分层科学数据超级块头解析，校验 8 字节标准签名 (\x89HDF\r\n\x1a\n)、超级块版本 (0..3) 与偏移字节宽 (4/8)。
 
@@ -11,7 +11,7 @@ HDF5 分层科学数据超级块头解析，校验 8 字节标准签名 (\x89HDF
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import datafile_hdf5;`：
 
 ```sh
-k add kense-labs/k-datafile-hdf5 --version "^0.1.0"
+k add kense-labs/k-datafile-hdf5 --version "^0.1.1"
 k lock
 k audit
 ```
