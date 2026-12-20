@@ -1,4 +1,4 @@
-namespace core;
+namespace datafile_hdf5_core;
 
 import std;
 

@@ -1,7 +1,7 @@
 namespace datafile_hdf5;
 
 import std;
-import .internal.core;
+import .internal.datafile_hdf5_core;
 
 struct Hdf5Superblock {
     ok:          bool = false,
@@ -25,7 +25,7 @@ fn read_dataset(buf: const u8[:]) -> Hdf5Superblock {
     if buf.len < 11 {
         return Hdf5Superblock { ok: false, rc: 1, last_offset: buf.len, .. };
     }
-    if !core::has_hdf5_sig(buf) {
+    if !datafile_hdf5_core::has_hdf5_sig(buf) {
         return Hdf5Superblock { ok: false, rc: 2, last_offset: 0, .. };
     }
     let ver = buf[8] as i64;
